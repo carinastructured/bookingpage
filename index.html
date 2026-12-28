@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carina Structured</title>
+<meta name="claude:search" content="Booking page for Carina Structured, which builds custom infrastructure for resorts, hotels, and inns. Visitors see what an owner's life can look like afterwards, how a project works, and pick a time on a calendar in the page. Sunset villa look with a gold window onto a moving sea, swaying palms and a glossy reception desk; the sky turns to night down the page. Also a landing page or call scheduler.">
+<meta name="description" content="Carina Structured builds custom infrastructure for resorts, hotels, and inns: one system for bookings, guests, rooms, team, and money.">
+<meta property="og:title" content="Carina Structured: custom infrastructure for resorts, hotels, and inns">
+<meta property="og:description" content="One system built around your property. Start with a free discovery call with the founder.">
+<meta name="theme-color" content="#6b1f1a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Corben&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--plum:#3d0f33;--wine:#5a1540;--cream:#fff1e0;--gold:#ffc24a;--peach:#ffd9b8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(#8d6cb8,#f3a184 45%,#e2607a 60%,#7a3f8f) fixed;color:var(--plum);font:18px/1.55 Jost,"Century Gothic",Futura,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand{font-family:Corben,"Cooper Black",Georgia,serif;font-weight:400;line-height:1.16;margin:0;text-wrap:balance}
+h1{font-size:clamp(35px,3.9vw,54px)}
+h2{font-size:clamp(31px,3.7vw,48px)}
+h3{font-size:23px;line-height:1.28}
+p{margin:0}
+b{font-weight:600}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 3px var(--plum)}
+.band{position:relative;padding:clamp(56px,7vw,104px) max(5vw,18px)}
+.in{position:relative;max-width:1220px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:10px;background:linear-gradient(100deg,#f59a23,#ffe9a3 38%,#ffbe3d 60%,#ef8a1c);color:var(--plum);font-weight:600;text-decoration:none;box-shadow:inset 0 0 0 2px #fff0b8,0 6px 18px #3d0f3366}
+.btn:hover{background:linear-gradient(100deg,#ffb03c,#fff3c4 38%,#ffd061 60%,#ff9f2e)}
+#view{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+
+header{position:absolute;z-index:3;left:0;right:0;top:0;padding:14px max(5vw,18px);color:var(--cream)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-size:23px;text-decoration:none;display:inline-flex;align-items:center;gap:9px}
+.brand svg{width:40px;height:44px;flex:none}
+nav{display:flex;gap:28px}
+nav a{min-height:44px;display:inline-flex;align-items:center;font-weight:500}
+nav a:not(:hover){text-decoration:none}
+
+/* the room: #room paints the wall, window frame, counter and gold front around these boxes */
+.hero{position:relative;color:var(--cream);overflow:hidden}
+.nogl .hero{background:#7c2618}
+#room{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);gap:clamp(20px,3vw,52px);min-height:max(560px,calc(min(100vh,900px) - 236px));margin-inline:max(5vw,18px,calc(50vw - 610px))}
+.say{padding:92px 0 34px;align-self:center}
+.say p{font-size:20px;max-width:31em;margin-top:20px}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:28px}
+.go a:not(.btn){min-height:44px;display:inline-flex;align-items:center;font-weight:500}
+#win{margin-top:72px}
+#top1{position:relative;height:104px}
+.thing{position:absolute;overflow:visible}
+.front{position:relative;list-style:none;margin:0;padding:22px max(5vw,18px,calc(50vw - 610px)) 26px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,1.200vw,16px)}
+.front li{height:84px;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:11px;box-shadow:inset 0 0 0 2px #ffe7a0cc,inset 0 -8px 14px #7a240a66,inset 0 8px 12px #fff3c455,0 0 0 3px #5e1a0c}
+.front span{padding:4px clamp(4px,1vw,16px);border-radius:3px;background:#fff4e2;color:var(--plum);font:400 clamp(12.500px,1.35vw,18px)/1.3 Corben,Georgia,serif;box-shadow:0 0 0 2px #a8500f,0 0 0 4px #ffd87c}
+.front li::after{content:"";width:46%;height:9px;border-radius:5px;background:linear-gradient(#fff6d0,#f0a02a 45%,#8a3509);box-shadow:0 4px 5px #5e1a0c99}
+
+.fit{background:linear-gradient(#4a1238,#4a1238f0 260px,#4a123800 620px);overflow:hidden}
+.fit h2,.fit .lede{color:var(--cream)}
+.fit h2{max-width:15em}
+.lede{font-size:20px;max-width:37em;margin-top:16px}
+.bloom{position:absolute;pointer-events:none}
+.panels{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.panels li{position:relative;overflow:hidden;grid-column:span 3;border-radius:16px;border:5px solid #0000;background:var(--b) padding-box,linear-gradient(118deg,#b9560e,#ffe08a 16%,#f09a24 32%,#fff2ba 47%,#d9771a 62%,#ffd671 80%,#a9480c) border-box;color:var(--t);display:flex;flex-direction:column;gap:12px;padding:26px 24px 22px;box-shadow:0 12px 28px #3d0f3340}
+.panels li>*{position:relative}
+.panels p{font-size:19px}
+.next{margin-top:32px;display:flex;justify-content:center}
+/* light sliding over lacquer */
+.edge{position:absolute!important;inset:0;pointer-events:none}
+.edge i{position:absolute;top:-20%;bottom:-20%;left:0;width:46%;background:linear-gradient(100deg,#fff0 8%,var(--g) 42%,var(--g) 50%,#fff0 54%,var(--g) 60%,#fff0 74%);transform:translateX(-110%);animation:gleam 11s ease-in-out infinite;will-change:transform}
+.panels li:nth-child(3n+2) .edge i{animation-delay:-3.500s}.panels li:nth-child(3n) .edge i{animation-delay:-7s}
+@keyframes gleam{0%{transform:translateX(-110%)}60%,100%{transform:translateX(330%)}}
+.a{--b:linear-gradient(168deg,#a82a72,#8a1f66 48%,#6f1a63 50%,#8e2470);--t:#fff1e0;--g:#ffb0d42e}
+.b{--b:linear-gradient(168deg,#ffd27a,#ffb743 48%,#f7a32c 50%,#ffc45c);--t:#3d0f33;--g:#fffbe08c}
+.c{--b:linear-gradient(168deg,#c4441c,#ad3414 48%,#98290f 50%,#b63c18);--t:#fff1e0;--g:#ffd09038}
+.d{--b:linear-gradient(168deg,#e3c9f3,#d3b1ea 48%,#c7a0e2 50%,#dcbdef);--t:#3d0f33;--g:#ffffff80}
+.e{--b:linear-gradient(168deg,#ffd9c4,#ffc0a2 48%,#fbb092 50%,#ffceb5);--t:#3d0f33;--g:#ffffff8c}
+
+.facts{margin:34px 0 0;padding:clamp(26px,3vw,42px);background:#fff1e0;border-radius:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,56px)}
+.facts dt{font:400 clamp(42px,4.8vw,62px)/1.15 Corben,Georgia,serif;color:#b5341a}
+.facts dd{margin:4px 0 0}
+.facts a{display:block;font-size:15px;margin-top:8px}
+
+.heard{margin-top:52px;padding:clamp(26px,3vw,42px);background:#fff1e0;border-radius:16px}
+.heard h3{font-size:28px}
+.heard .facts{margin-top:22px;padding:0;background:none}
+.said dt{font-size:clamp(23px,2.1vw,28px);line-height:1.3}
+.said dd{margin-top:10px}
+
+.how{margin-top:52px;padding:clamp(26px,3.4vw,46px);border-radius:16px;border:5px solid #0000;background:linear-gradient(120deg,#b63a17,#a12a35 46%,#861f63) padding-box,linear-gradient(118deg,#b9560e,#ffe08a 16%,#f09a24 32%,#fff2ba 47%,#d9771a 62%,#ffd671 80%,#a9480c) border-box;color:var(--cream)}
+.how h2{font-size:clamp(28px,3vw,40px)}
+.how ol{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(26px,4vw,60px)}
+.how li svg{display:block;width:104px;height:92px;margin-bottom:18px;overflow:visible}
+.how h3{margin-bottom:10px}
+
+.book .in{display:grid;grid-template-columns:minmax(0,.66fr) minmax(0,1.34fr);gap:clamp(24px,3vw,44px);align-items:start}
+.note{background:#fff1e0;border-radius:16px;padding:clamp(24px,2.600vw,36px)}
+.note h2{font-size:clamp(30px,3vw,40px)}
+.note .lede{font-size:18px;margin-top:10px}
+.note h3{margin-top:26px}
+.owner{margin-top:24px}
+.note.owner h3{margin:0;font-size:28px}
+.owner p{margin-top:12px}
+.bring{list-style:none;margin:12px 0 0;padding:0}
+.bring li{padding:12px 0;border-top:1px solid #d9771a}
+.cal{border:8px solid #0000;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(118deg,#b9560e,#ffe08a 16%,#f09a24 32%,#fff2ba 47%,#d9771a 62%,#ffd671 80%,#a9480c) border-box;border-radius:20px;overflow:hidden;height:776px}
+.cal iframe{display:block;width:100%;max-width:680px;margin:0 auto;height:100%;border:0}
+.cal.off{height:auto;min-height:380px;display:grid;place-content:center;justify-items:center;gap:20px;padding:40px 24px;text-align:center;font-size:20px}
+footer{background:var(--plum);color:var(--cream);padding:26px max(5vw,18px)}
+footer .in{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+.still *{animation-play-state:paused!important}
+
+@media(max-width:1000px){
+.book .in{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:760px){
+.hero .in{grid-template-columns:minmax(0,1fr);min-height:0;gap:0}
+.say{padding:88px 0 28px}
+#win{margin-top:0;height:min(92vw,520px)}
+.front li{height:74px}
+.facts,.how ol{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){.thing:nth-of-type(-n+2){left:39%!important}.brand{font-size:19px;white-space:nowrap}nav a{white-space:nowrap}h1{font-size:clamp(28px,8.200vw,34px)}.fit .bloom{top:-74px!important;right:-26px!important;width:88px!important}.panels li:nth-child(n){grid-column:1/-1}.front{gap:5px;padding-inline:10px}.front span{padding:3px 4px}.cal{height:1096px}.cal.off{height:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="view" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <radialGradient id="hg" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="98"><stop offset=".03" stop-color="#7a0f1c"/><stop offset=".24" stop-color="#d63a12"/><stop offset=".58" stop-color="#ff7a1c"/><stop offset="1" stop-color="#ffb45c"/></radialGradient>
+  <linearGradient id="br" x1="0" x2="1"><stop offset="0" stop-color="#8a3509"/><stop offset=".18" stop-color="#f3a52e"/><stop offset=".34" stop-color="#fff3c0"/><stop offset=".52" stop-color="#f6ad35"/><stop offset=".78" stop-color="#b9560e"/><stop offset=".92" stop-color="#ffcf6b"/><stop offset="1" stop-color="#8a3509"/></linearGradient>
+  <linearGradient id="dk" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffb088"/><stop offset="1" stop-color="#ff7040"/></linearGradient>
+  <g id="hp"><path d="M0 0C-20-18-50-46-44-72-42-84-32-82-28-90-20-99-10-90 0-95 10-90 20-99 28-90 32-82 42-84 44-72 50-46 20-18 0 0z" fill="url(#hg)"/><path d="M0 0C20-18 50-46 44-72 42-84 32-82 28-90 34-60 18-30 0 0z" fill="#b52a0c" opacity=".30"/><path d="M0-10C-4-34-16-54-24-72M0-10C0-36 1-58 0-78M0-10C4-34 16-54 24-72" fill="none" stroke="#c93a10" stroke-width="2" stroke-linecap="round" opacity=".7"/><path d="M-41-66C-40-80-31-80-27-87-20-95-10-87 0-92" fill="none" stroke="#ffe0a6" stroke-width="2.500" stroke-linecap="round"/></g>
+  <symbol id="hibiscus" viewBox="-100 -100 200 200"><use href="#hp"/><use href="#hp" transform="rotate(72)"/><use href="#hp" transform="rotate(144)"/><use href="#hp" transform="rotate(216)"/><use href="#hp" transform="rotate(288)"/><path d="M0 0C14-4 34-12 54-30" fill="none" stroke="#a3142a" stroke-width="8" stroke-linecap="round"/><g fill="#ffd65c"><circle cx="38" cy="-28" r="5"/><circle cx="46" cy="-34" r="5"/><circle cx="54" cy="-41" r="5"/><circle cx="62" cy="-33" r="5"/><circle cx="58" cy="-22" r="5"/><circle cx="48" cy="-16" r="5"/></g></symbol>
+  <symbol id="bell" viewBox="0 0 160 110"><path d="M12 98q0-10 14-10h108q14 0 14 10v8H12z" fill="url(#br)"/><path d="M12 101h136v5H12z" fill="#6b2408" opacity=".6"/><path d="M22 86C22 48 46 26 80 26s58 22 58 60z" fill="url(#br)"/><path d="M22 86h116v-7H23z" fill="#7a2c08" opacity=".55"/><path d="M40 72C42 52 54 40 68 36" fill="none" stroke="#fffbe6" stroke-width="7" stroke-linecap="round"/><path d="M122 74C122 58 114 46 104 40" fill="none" stroke="#e2607a" stroke-width="5" stroke-linecap="round" opacity=".7"/><path d="M74 14h12v14H74z" fill="url(#br)"/><ellipse cx="80" cy="12" rx="13" ry="7" fill="url(#br)"/></symbol>
+  <symbol id="glass" viewBox="0 0 100 220"><path d="M14 8C12 60 20 112 50 122 80 112 88 60 86 8z" fill="#ffe9dc" opacity=".34"/><path d="M15 42C17 82 26 112 50 119 74 112 83 82 85 42z" fill="url(#dk)" opacity=".94"/><ellipse cx="50" cy="42" rx="35" ry="6" fill="#ffd0a8"/><path d="M47 120h6l2 82H45z" fill="#fff" opacity=".62"/><path d="M52 120h2l2 82h-3z" fill="#ffb95e"/><ellipse cx="50" cy="208" rx="32" ry="7" fill="#fff" opacity=".5"/><path d="M18 208a32 7 0 0 0 64 0" fill="none" stroke="#ffd27a" stroke-width="2.500"/><ellipse cx="50" cy="8" rx="36" ry="6" fill="none" stroke="#fff5e6" stroke-width="2"/><path d="M24 20C23 60 28 88 38 102" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".85"/><path d="M80 52C79 76 74 94 66 104" fill="none" stroke="#ffe49a" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="tap" viewBox="0 0 120 106"><path d="M34 96V44C34 10 86 6 88 42v8" fill="none" stroke="#9a430b" stroke-width="15" stroke-linecap="round"/><path d="M33 96V44C33 11 85 8 87 42v7" fill="none" stroke="#ffb83c" stroke-width="10" stroke-linecap="round"/><path d="M31 92V44C32 18 62 12 74 22" fill="none" stroke="#fff3c0" stroke-width="3" stroke-linecap="round"/><path d="M78 46h19v10H78z" fill="url(#br)"/><path d="M16 94h36v11H16zM4 66h18v7H4zM10 72h7v22h-7z" fill="url(#br)"/><path d="M88 68c7 10 9 14 9 19a9 9 0 0 1-18 0c0-5 2-9 9-19z" fill="#ffc9dc"/><path d="M84 86c0 4 2 6 5 6" fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round"/></symbol>
+  <symbol id="plan" viewBox="0 0 120 106"><path d="M20 10h76v92H20z" fill="#d9a7c4"/><path d="M14 6h76v92H14z" fill="#fff4e2"/><path d="M34 0h36v14H34z" fill="url(#br)"/><g fill="none" stroke="#8a1f66" stroke-width="3"><path d="M26 28h52v54H26zM26 54h30M56 28v36M56 74v8"/></g><path d="M29 57h24v22H29z" fill="#ffb743"/><path d="M59 31h16v48H59z" fill="#f2a5c4"/><path d="M29 31h24v20H29z" fill="#d3b1ea"/></symbol>
+<symbol id="palm" viewBox="0 0 100 110"><path d="M50 40C58 60 57 82 47 106h15C69 82 67 58 56 38z" fill="#ffc24a"/><path d="M57 58l8-3M59 70l8-2M58 82l8-1M55 94l8 0" stroke="#5a1540" stroke-width="2.5"/><g fill="#ffe08a" ><path d="M0 0C10-16 32-17 43 3 38-1 34-2 31-1L30 5 25-1 20-2 18 4 13-2C8-3 4-2 0 0z" transform="translate(53 40) rotate(-32)"/><path d="M0 0C10-16 32-17 43 3 38-1 34-2 31-1L30 5 25-1 20-2 18 4 13-2C8-3 4-2 0 0z" transform="translate(53 40) rotate(16)"/><path d="M0 0C10-16 32-17 43 3 38-1 34-2 31-1L30 5 25-1 20-2 18 4 13-2C8-3 4-2 0 0z" transform="translate(53 40) scale(-1 1) rotate(-32)"/><path d="M0 0C10-16 32-17 43 3 38-1 34-2 31-1L30 5 25-1 20-2 18 4 13-2C8-3 4-2 0 0z" transform="translate(53 40) scale(-1 1) rotate(16)"/><path d="M0 0C10-16 32-17 43 3 38-1 34-2 31-1L30 5 25-1 20-2 18 4 13-2C8-3 4-2 0 0z" transform="translate(53 40) rotate(-78)"/></g><g fill="#ff8a4c"><circle cx="49" cy="45" r="5"/><circle cx="59" cy="46" r="5"/></g></symbol>
+</defs></svg>
+<header><div class="in">
+  <a class="brand" href="#top"><svg aria-hidden="true"><use href="#palm"/></svg>Carina Structured</a>
+  <nav aria-label="Main"><a href="#book">Book a call</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="room" role="img" aria-label="A reception desk with five gold drawers in front of a tall window. Outside, the sun has just set over a calm sea with palm trees."></canvas>
+  <div class="in">
+  <div class="say">
+    <h1>You built the getaway.<br>Now it's your turn to&nbsp;get&nbsp;away.</h1>
+    <p>Carina Structured builds custom infrastructure for resorts, hotels, and inns. Your bookings, guests, rooms, team, and money stop living in separate places and start working as one system, built around the way your property runs.</p>
+    <div class="go"><a class="btn" href="#book">Book a free discovery call</a></div>
+  </div>
+  <div id="win"></div>
+  </div>
+  <div id="top1">
+    <svg class="thing" aria-hidden="true" style="left:51%;width:clamp(84px,9vw,128px);aspect-ratio:160/110;top:calc(100% - 38px);transform:scaleY(-.62);transform-origin:top;opacity:.34"><use href="#bell"/></svg><svg class="thing" aria-hidden="true" style="left:51%;width:clamp(84px,9vw,128px);aspect-ratio:160/110;bottom:38px"><use href="#bell"/></svg>
+    <svg class="thing" aria-hidden="true" style="left:84%;width:clamp(50px,5.4vw,78px);aspect-ratio:100/220;top:calc(100% - 44px);transform:scaleY(-.62);transform-origin:top;opacity:.34"><use href="#glass"/></svg><svg class="thing" aria-hidden="true" style="left:84%;width:clamp(50px,5.4vw,78px);aspect-ratio:100/220;bottom:44px"><use href="#glass"/></svg>
+    <svg class="thing" aria-hidden="true" style="left:66%;width:clamp(92px,11vw,156px);aspect-ratio:1;top:calc(100% - 14px);transform:scaleY(-.62);transform-origin:top;opacity:.34"><use href="#hibiscus"/></svg><svg class="thing" aria-hidden="true" style="left:66%;width:clamp(92px,11vw,156px);aspect-ratio:1;bottom:14px"><use href="#hibiscus"/></svg>
+  </div>
+  <ul class="front" aria-label="What the system brings together"><li><span>Bookings</span></li><li><span>Guests</span></li><li><span>Rooms</span></li><li><span>Team</span></li><li><span>Money</span></li></ul>
+</section>
+
+<section class="band fit" id="fit"><div class="in">
+  <svg class="bloom" aria-hidden="true" style="right:-24px;top:-40px;width:clamp(100px,17vw,220px);aspect-ratio:1"><use href="#hibiscus"/></svg>
+  <h2>It's time to get a custom infrastructure when…</h2>
+  <p class="lede">This is what life can look like once your property runs on a system built for it.</p>
+  <ul class="panels">
+    <li class="a m1"><span class="edge"><i></i></span><h3>You want to take the whole slow season off</h3><p>Not a long weekend with your laptop. Weeks, somewhere with a different time zone and no front desk. The place is open and in good hands, or it's closed because you chose to close it.</p></li>
+    <li class="b m2"><span class="edge"><i></i></span><h3>You want a full house to finally pay like one</h3><p>A packed month should show up in your bank account. You want to pay yourself on the same day every month, and open the banking app without holding your breath.</p></li>
+    <li class="c m3"><span class="edge"><i></i></span><h3>Something breaks on Saturday, and you want to hear on Monday that it's already fixed</h3><p>There's a photo, a receipt, and a guest who got a drink on the house. Nobody called you, because nobody needed to.</p></li>
+    <li class="d m4"><span class="edge"><i></i></span><h3>You want to fall asleep without checking your rates</h3><p>No more lying there looking up what the place down the road is charging. Your rates are settled by dinner, and your numbers are waiting with your coffee.</p></li>
+    <li class="a m3"><span class="edge"><i></i></span><h3>You want your regulars to come straight back to you</h3><p>They got engaged on your porch. They've had anniversaries, a 40th birthday, and one very loud Christmas with you, and this year they're bringing the baby. You want them to book with you, not through a site that takes a cut, and you want the time to sit down and hear the story again.</p></li>
+    <li class="e m4"><span class="edge"><i></i></span><h3>You want to swim in your own pool</h3><p>You built the place where everyone else gets to exhale. They float, they nap, they order another round, and you carry the towels. You want to be the one in the water, with your phone in a drawer. You want a real vacation of your own, instead of always working so other people can have theirs.</p></li>
+  </ul>
+  <p class="next"><a class="btn" href="#book">Book a free discovery call</a></p>
+  <section class="how" id="how">
+    <h2>How your system gets built</h2>
+    <ol>
+      <li><svg aria-hidden="true"><use href="#tap"/></svg><h3>We find the leak</h3><p>A free call with me, the founder. We trace where your time and money slip away, and I'll tell you if it isn't the right fit.</p></li>
+      <li><svg aria-hidden="true"><use href="#plan"/></svg><h3>You see the plan</h3><p>You get a custom proposal sent straight to your inbox. When you're ready, we start.</p></li>
+      <li><svg aria-hidden="true"><use href="#bell"/></svg><h3>We audit, then build</h3><p>Every project opens with a complete Business Audit, included in the initial price, so the system fits your property.</p></li>
+    </ol>
+  </section>
+  <p class="next"><a class="btn" href="#book">Book a free discovery call</a></p>
+  <div class="heard"><h3>Other owners want this, too</h3>
+  <dl class="facts said">
+    <div><dt>“…a life where we were closed for 3 months a year to travel.”</dt><dd>Why one couple opened a small beach hotel in Mexico.<a href="https://bestofama.com/amas/e7tljg" target="_blank" rel="noopener">Owner's Q&amp;A on Reddit, 2019</a></dd></div>
+    <div><dt>“…spend more time with my kids when they're young.”</dt><dd>Why one New York innkeeper opens only on weekends.<a href="https://goodtripmag.substack.com/p/so-you-want-to-live-like-donna-from" target="_blank" rel="noopener">Interview in Good Trip</a></dd></div>
+    <div><dt>79% plan to grow</dt><dd>of hotel owners and developers surveyed want to expand their portfolio within five years.<a href="https://investor.wyndhamhotels.com/news-events/press-releases/detail/405/hotel-owners-at-an-ai-crossroads-as-confidence-and-growth" target="_blank" rel="noopener">Wyndham Owner Trends Report, 325 people, 2026</a></dd></div>
+  </dl></div>
+  <p class="next"><a class="btn" href="#book">Book a free discovery call</a></p>
+</div></section>
+
+<section class="band book" id="book"><div class="in">
+  <div class="note">
+    <h2>Pick a time</h2>
+    <p class="lede">The call is free. Times show in your own time zone.</p>
+    <h3>Bring these with you</h3>
+    <ul class="bring"><li>Your type of property and roughly how many rooms</li><li>Roughly what you brought in last year, and your busy and slow months</li><li>Where your bookings come from and the tools you use</li><li>The one problem you'd fix first</li></ul>
+  </div>
+  <div>
+    <div class="cal" id="cal"></div>
+    <div class="note owner">
+      <h3>Owner to owner</h3>
+      <p>When you book, you talk to me, the founder. I run a business too, so I know how it feels to carry the whole thing: the decisions nobody else sees, the math you do in your head at night, and the brave face you put on because people are counting on you.</p>
+      <p>That's why I only do owner-to-owner calls. You shouldn't have to explain the struggle to someone who has never lived it. You talk, I listen, and you're heard by someone who understands.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in"><span class="brand"><svg aria-hidden="true"><use href="#palm"/></svg>Carina Structured</span><span>Custom infrastructure for resorts, hotels, and inns</span><span>© <span id="yr">2026</span></span></div></footer>
+
+<script>
+{
+/* The calendar this page books into. Change it here. */
+const CALENDLY='https://calendly.com/marimail243az/carina-discovery-call';
+
+/* Tag bookings as coming from YouTube, unless the visitor's link carries its own tags. */
+const from=new URLSearchParams(location.search),tags=new URLSearchParams({utm_source:'youtube'});
+for(const k of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])if(from.get(k))tags.set(k,from.get(k));
+
+/* The calendar sits directly in the page as a frame. */
+const look=new URLSearchParams(tags);
+for(const [k,v] of Object.entries({embed_domain:location.hostname||'localhost',embed_type:'Inline',hide_gdpr_banner:'1',background_color:'ffffff',text_color:'3d0f33',primary_color:'a82a72'}))look.set(k,v);
+const box=document.getElementById('cal'),frame=document.createElement('iframe');
+frame.title='Pick a day and time for your discovery call';
+/* Some previews block outside pages. Say so there instead of showing an empty box. */
+document.addEventListener('securitypolicyviolation',e=>{
+  if(!e.blockedURI.includes('calendly'))return;
+  box.classList.add('off');box.textContent='Your live calendar appears right here on the website. This preview can\u2019t show outside calendars.';
+});
+frame.src=CALENDLY+'?'+look;
+box.append(frame);
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+
+<script>
+/* The sunset and the room. Two WebGL pictures: #view behind the page, #room around the first screen. */
+{
+const VERT='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+/* scene(): sea, sky and palms. hour 0 = golden sunset, 1 = magenta dusk, 2 = night */
+const SCENE=`precision highp float;
+uniform vec2 res,off,view;uniform float t,hour,scale;uniform sampler2D palms;
+float h1(vec2 p){p=mod(p,289.);return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+ return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
+float fbm(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*n(p);p=p*2.05+5.3;a*=.5;}return s;}
+vec3 three(vec3 a,vec3 b,vec3 c){return hour<1.?mix(a,b,hour):mix(b,c,hour-1.);}
+vec3 sky(float s,float x){
+ vec3 a=three(vec3(.95,.36,.27),vec3(1.,.42,.40),vec3(.78,.28,.46)),b=three(vec3(1.,.63,.36),vec3(.98,.52,.58),vec3(.47,.20,.52)),
+ c=three(vec3(.98,.76,.68),vec3(.74,.45,.78),vec3(.22,.13,.42)),d=three(vec3(.70,.60,.86),vec3(.40,.27,.66),vec3(.09,.06,.25));
+ vec3 k=mix(a,b,smoothstep(.0,.17,s));k=mix(k,c,smoothstep(.13,.46,s));k=mix(k,d,smoothstep(.40,1.,s));
+ float w=smoothstep(.50,.78,fbm(vec2(x*1.5+t*.012,s*9.+x*.7)))*smoothstep(.10,.32,s);
+ return mix(k,three(vec3(1.,.70,.62),vec3(1.,.60,.66),vec3(.50,.26,.56)),w*.5);}
+vec2 palm(vec2 u,float asp){
+ float x=(u.x-1.)*asp+1.;if(x<0.)x=-x;float lean=(1.-u.y);
+ float gust=.7+.3*sin(t*.31+x*2.);
+ x+=gust*(.0125*sin(t*.85+x*2.5)+.0050*sin(t*1.9+u.y*8.+x*6.))*smoothstep(.12,1.,u.y);
+ return texture2D(palms,vec2(clamp(x,0.,1.),clamp(lean+gust*.0042*sin(t*1.6+x*13.)*smoothstep(.12,.6,u.y),0.,1.))).rg;}
+vec3 sea(vec2 u,float asp){
+ const float hz=.44;float y=u.y-hz,x=(u.x-.5)*asp;vec3 c;
+ if(y>0.){float s=y/(1.-hz);c=sky(s,x);
+  float nite=smoothstep(1.3,2.,hour);
+  if(nite>0.){vec2 g=vec2(x,u.y)*26.,gi=floor(g),gf=fract(g)-.5;float r=h1(gi);c+=nite*step(.80,r)*smoothstep(.12,.0,length(gf+vec2(h1(gi+7.)-.5,r-.9)*.6))*(.5+.4*sin(t*1.5+r*90.))*smoothstep(.2,.6,s);
+   vec2 m=vec2((u.x-.5)*asp-.02,u.y-.82);c+=nite*vec3(1.,.86,.72)*(smoothstep(.040,.037,length(m))*.9+.16*exp(-length(m)*9.));}
+ }else{
+  float d=-y,z=1./(d+.05);
+  float w=n(vec2(x*z*.55+t*.08,z*3.3-t*.35))*.6+n(vec2(x*z*1.6-t*.12,z*8.-t*.8))*.4;
+  float line=.5+.5*sin(z*7.5-t*.55+w*5.+x*1.4);
+  c=sky(clamp(d*1.5+(w-.5)*.42*smoothstep(0.,.1,d),.0,1.),x);
+  c=mix(c,three(vec3(.82,.47,.72),vec3(.56,.26,.66),vec3(.17,.09,.35)),.18+.42*line*smoothstep(0.,.07,d));
+  float sx=(u.x-.62)*asp;c+=three(vec3(1.,.62,.36),vec3(1.,.50,.46),vec3(.8,.6,.62))*smoothstep(.60,.86,w)*exp(-sx*sx*9.)*(.55+.45*line);
+ }
+ return c;}
+vec3 scene(vec2 px){
+ vec2 u=px/view;float asp=view.x/view.y;vec3 c=sea(u,asp);vec2 q=palm(u,asp);
+ return mix(c,mix(three(vec3(.17,.06,.09),vec3(.13,.04,.13),vec3(.05,.02,.10)),three(vec3(.78,.33,.10),vec3(.62,.22,.24),vec3(.30,.12,.30)),q.y*1.5),smoothstep(.15,.7,q.x));}
+`;
+const VIEW=SCENE+`void main(){gl_FragColor=vec4(scene(gl_FragCoord.xy/scale),1.);}`;
+/* win, desk and front are boxes on the page: left, bottom, right, top */
+const ROOM=SCENE+`uniform vec4 win,desk;
+vec3 foil(vec2 p,float k){
+ vec2 w=p*vec2(.8,.62);w+=.8*vec2(n(w*1.1+t*.05),n(w*1.1+7.-t*.04));float a=n(w*1.5)*.7+n(w*3.1+3.)*.3,b=n(w*vec2(5.,9.)+a*3.);
+ float l=.50+.40*sin(a*9.5+t*.18)+.13*(b-.5)+.07*(n(p*22.)-.5)+k;
+ vec3 c=mix(vec3(.76,.29,.04),vec3(.95,.52,.09),smoothstep(.0,.42,l));c=mix(c,vec3(1.,.76,.28),smoothstep(.36,.74,l));return mix(c,vec3(1.,.95,.70),smoothstep(.74,1.,l));}
+vec3 brass(float v,float x){float l=.5+.32*sin(v*6.28-1.1)+.16*sin(v*15.+x*.01)+.10*sin(x*.021+t*.5);
+ return mix(mix(vec3(.45,.14,.03),vec3(.95,.55,.11),smoothstep(.1,.55,l)),vec3(1.,.93,.62),smoothstep(.55,.95,l));}
+vec3 wall(vec2 p){
+ float wd=win.z-win.x;float v=(p.y-desk.w)/(win.w-desk.w);
+ vec3 c=mix(vec3(.60,.185,.085),vec3(.47,.115,.12),clamp(v,0.,1.));
+ c*=1.-.22*smoothstep(0.,1.,(win.x-p.x)/max(win.x,200.));
+ vec2 q=vec2((p.x-(win.x-560.))/520.,(p.y-desk.w-40.)/430.-(p.x-(win.x-560.))/2600.);
+ float beam=smoothstep(0.,.06,q.x)*smoothstep(1.,.94,q.x)*smoothstep(0.,.06,q.y)*smoothstep(1.,.94,q.y);
+ beam*=smoothstep(.010,.024,abs(q.x-.30));
+ float sh=0.;for(int i=0;i<4;i++){float f=float(i);sh+=texture2D(palms,vec2(.44+q.x*.56+.014*sin(t*.85+q.y*2.)+.004*mod(f,2.),1.-q.y*.86-.10+.005*floor(f*.5))).r;}
+ return c+vec3(.17,.062,.012)*beam*(1.-.75*sh*.25);}
+/* everything that stands up behind the counter; a is 0 where the view shows through */
+vec4 upright(vec2 p){
+ float F=13.;vec2 a=p-win.xy,b=win.zw-p;float ins=min(min(a.x,b.x),b.y),wd=win.z-win.x;
+ if(ins<0.){vec3 w=wall(p);if(ins>-9.&&p.y<win.w+9.)w*=.62;return vec4(w,1.);}
+ if(ins<F){float v=ins/F;return vec4(brass(v,a.x<F||b.x<F?p.y:p.x),1.);}
+ float pane=wd*.17,x=a.x-F;
+ if(x<pane){vec2 g=vec2(x*.022,p.y*.010);float bump=n(p*vec2(.16,.10));vec3 f=foil(g+bump*.10,.03);vec3 s=sea((p+vec2(bump-.5,n(p*.13+5.)-.5)*70.)/view,view.x/view.y);float lit=smoothstep(.25,.75,.5+.5*sin(g.y*1.1+g.x*.8+t*.15));return vec4(mix(s*1.05,f,.30+.45*lit)+.14*(bump-.5),1.);}
+ if(x<pane+F)return vec4(brass((x-pane)/F,p.y),1.);
+ float r=b.x-F;
+ if(x<pane+F+5.||r<5.||b.y-F<5.)return vec4(0.12,.02,.06,.35);
+ return vec4(0.);}
+void main(){
+ vec2 p=gl_FragCoord.xy/scale+off;vec4 o;float W=desk.z-desk.x;
+ float cx=(p.x-desk.x)/W*2.-1.,H=desk.w-desk.y,edge=desk.y+10.-(1.-cx*cx)*12.;
+ if(p.y>desk.w){o=upright(p);
+ }else if(p.y>edge){
+  float d=(desk.w-p.y)/H;float rip=(n(vec2(p.x*.012,p.y*.10))-.5)*10.*d;
+  vec2 m=vec2(p.x+rip,desk.w+(desk.w-p.y)*2.6+rip*.6);
+  vec3 r=vec3(0);for(int i=0;i<3;i++){vec2 s=m+vec2(0.,float(i)*9.*d);vec4 up=upright(s);r+=mix(scene(s),up.rgb,up.a)/3.;}
+  float side=smoothstep(.12,.72,(p.x-desk.x)/W);
+  vec3 tint=mix(vec3(1.,.52,.20),vec3(.80,.30,.76),side);
+  o.rgb=r*mix(vec3(1.),tint*1.25,.62)+tint*(.10+.16*d);
+  o.rgb+=vec3(1.,.72,.62)*pow(n(vec2(p.x*.006+t*.05,p.y*.03)),4.)*.55;
+  o.rgb=mix(o.rgb*.55,o.rgb,smoothstep(0.,.10,d));o.a=1.;
+  float e=p.y-edge;if(e<7.)o.rgb=brass(e/7.*.8+.1,p.x);
+ }else{
+  float d=edge-p.y;o=vec4(foil(p*vec2(.0060,.0110),-.04)*.96,1.);o.rgb*=mix(.42,1.,smoothstep(0.,20.,d));}
+ gl_FragColor=vec4(o.rgb*o.a,o.a);}`;
+
+function picture(canvas,frag,alpha){
+  const gl=canvas.getContext('webgl',{alpha,antialias:false,powerPreference:'low-power'});
+  if(!gl)return null;
+  const prog=gl.createProgram();
+  for(const [type,src] of [[gl.VERTEX_SHADER,VERT],[gl.FRAGMENT_SHADER,frag]]){
+    const sh=gl.createShader(type);gl.shaderSource(sh,src);gl.compileShader(sh);
+    if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS)){console.error(gl.getShaderInfoLog(sh));return null}
+    gl.attachShader(prog,sh);
+  }
+  gl.linkProgram(prog);
+  if(!gl.getProgramParameter(prog,gl.LINK_STATUS))return null;
+  gl.useProgram(prog);
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+  const at=gl.getAttribLocation(prog,'p');gl.enableVertexAttribArray(at);gl.vertexAttribPointer(at,2,gl.FLOAT,false,0,0);
+  const u={};
+  return {gl,draw(scale,vals){
+    const box=canvas.getBoundingClientRect(),w=Math.max(1,Math.round(box.width*scale)),h=Math.max(1,Math.round(box.height*scale));
+    if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+    gl.viewport(0,0,w,h);
+    const all={res:[w,h],off:[box.left,innerHeight-box.bottom],view:[innerWidth,innerHeight],scale,...vals};
+    for(const k in all){u[k]??=gl.getUniformLocation(prog,k);const v=[].concat(all[k]);gl['uniform'+v.length+'f'](u[k],...v)}
+    gl.drawArrays(gl.TRIANGLES,0,3);
+  }};
+}
+
+/* Palms drawn once: red is the shape, green is how much sun each leaf catches. */
+function grove(){
+  const S=1024,c=document.createElement('canvas');c.width=c.height=S*2;
+  const x=c.getContext('2d');x.scale(2,2);x.fillStyle='#000';x.fillRect(0,0,S,S);x.lineCap='round';
+  let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+  const ink=g=>`rgb(255,${Math.round(g*150)},0)`;
+  const frond=(X,Y,a,len,sag,w)=>{
+    const ca=Math.cos(a),sa=Math.sin(a),mx=X+ca*len*.52,my=Y+sa*len*.80-len*.16,ex=X+ca*len,ey=Y+sa*len*.62+sag;
+    const at=k=>[(1-k)*(1-k)*X+2*k*(1-k)*mx+k*k*ex,(1-k)*(1-k)*Y+2*k*(1-k)*my+k*k*ey];
+    const N=Math.round(len/4.3),sun=.25+.75*rnd();
+    for(let i=2;i<=N;i++){
+      const k=i/N,[px,py]=at(k),[qx,qy]=at(k+.02),T=Math.hypot(qx-px,qy-py)||1,tx=(qx-px)/T,ty=(qy-py)/T;
+      const L=len*.20*Math.pow(Math.sin(Math.PI*(.10+.84*k)),.8);
+      for(const s of [-1,1]){
+        const dx=tx*.62-ty*s*.80,dy=ty*.62+tx*s*.80+.34,D=Math.hypot(dx,dy),l=L*(.85+.3*rnd()),ux=dx/D*l,uy=dy/D*l;
+        x.strokeStyle=ink(sun*(s*tx<0?.75:.22)*(.5+.5*rnd()));x.lineWidth=w*(.7+.4*rnd());
+        x.beginPath();x.moveTo(px,py);x.quadraticCurveTo(px+ux*.55,py+uy*.42,px+ux,py+uy+l*.16);x.stroke();
+      }
+    }
+    x.strokeStyle=ink(.5);x.lineWidth=w*1.3;x.beginPath();x.moveTo(X,Y);x.quadraticCurveTo(mx,my,ex,ey);x.stroke();
+  };
+  const crown=(X,Y,size,from,to,count,w)=>{
+    for(let i=0;i<count;i++){const a=-Math.PI*(from+(to-from)*(i+.5)/count)+(rnd()-.5)*.14,l=size*(.86+.24*rnd());frond(X,Y,a,l,size*(.16+.42*Math.abs(Math.cos(a))),w)}
+  };
+  const tree=(X,Y,base,lean,size,w)=>{
+    for(let i=0;i<150;i++){const k=i/150,y=base+(Y-base)*k,xx=X+lean*(1-k)*(1-k),r=w*(1.2-.5*k)*(i%5?1:1.09);
+      x.fillStyle=ink(.05);x.fillRect(xx-r,y-8,r*2,9);x.fillStyle=ink(i%5?.42:.2);x.fillRect(xx+r*.45,y-8,r*.5,9)}
+    crown(X,Y,size,1.27,-.27,12,size/88);x.fillStyle=ink(.2);x.beginPath();x.arc(X,Y+3,w*1.1,0,7);x.fill();
+  };
+  tree(600,492,1024,-18,108,5.5);
+  tree(806,270,1024,40,206,10);
+  tree(330,150,1024,-50,196,10);
+  crown(505,1010,150,1.0,0,8,1.9);crown(980,1000,170,1.02,-.02,9,2);crown(80,1010,180,1.02,-.02,9,2);
+  return c;
+}
+const $=i=>document.getElementById(i),viewC=$('view'),roomC=$('room');
+const vista=picture(viewC,VIEW,false),room=picture(roomC,ROOM,true),trees=grove();
+for(const it of [vista,room])if(it){
+  const gl=it.gl;gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,trees);gl.generateMipmap(gl.TEXTURE_2D);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+}
+if(!vista)viewC.style.display='none';
+if(!room){roomC.style.display='none';document.documentElement.classList.add('nogl')}
+
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+let paused=calm.matches,clock=8,last=0,dirty=true;
+const fit=$('fit'),book=$('book'),win=$('win'),desk=$('top1');
+const say=()=>document.documentElement.classList.toggle('still',paused);
+say();
+calm.addEventListener('change',()=>{paused=calm.matches;dirty=true;say()});
+addEventListener('scroll',()=>dirty=true,{passive:true});
+addEventListener('resize',()=>dirty=true);
+document.fonts?.ready.then(()=>dirty=true);
+
+const pass=el=>Math.min(1,Math.max(0,1-el.getBoundingClientRect().top/innerHeight));
+const rect=el=>{const b=el.getBoundingClientRect();return [b.left,innerHeight-b.bottom,b.right,innerHeight-b.top]};
+function frame(now){
+  requestAnimationFrame(frame);
+  if(now-last<32||(paused&&!dirty))return;
+  const dt=Math.min(.1,(now-last)/1000);last=now;dirty=false;
+  if(!paused)clock+=dt;
+  const vals={t:clock,hour:pass(fit)+pass(book)};
+  vista?.draw(Math.min(1.25,devicePixelRatio||1,1300/Math.max(innerWidth,innerHeight)),vals);
+  if(room&&roomC.getBoundingClientRect().bottom>0)room.draw(Math.min(devicePixelRatio||1,1.5,1700/innerWidth),{...vals,win:rect(win),desk:rect(desk)});
+}
+requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>
